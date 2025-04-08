@@ -3,7 +3,7 @@
 <details>
 <summary>checkka</summary>
 
-- [Elemento 1] (/Elemento 1)
+- [Elemento 1](./Elemento1.txt)
 
-- [Elemento 2] (/Elemento 2)
+- [Elemento 2](./Elemento2.txt)
 </details>
