@@ -1,5 +1,5 @@
 # Proyecto
- - [new page] (./readme.md)
+ - [new page](./readme.md)
 <details>
 <summary>checkka</summary>
 
