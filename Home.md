@@ -8,7 +8,7 @@
 - [Elemento 2](./Elemento2.txt)
 </details>
 
-# Readme/Documentacion
+# Proyecto
  - [new page](./readme.md)
 <details>
 <summary>checkka</summary>
