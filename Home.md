@@ -8,20 +8,17 @@
 - [Elemento 2](./Elemento2.txt)
 </details>
 
-# Proyecto
- - [new page](./readme.md)
+
 <details>
-<summary>checkka</summary>
+<summary>Proyecto</summary>
 
 - [Elemento 1](./Elemento1.txt)
 
 - [Elemento 2](./Elemento2.txt)
 </details>
 
-# Readme/Documentacion
- - [new page](./readme.md)
 <details>
-<summary>checkka</summary>
+<summary>Documentacion</summary>
 
 - [Elemento 1](./Elemento1.txt)
 
